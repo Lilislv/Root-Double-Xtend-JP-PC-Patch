@@ -6,6 +6,16 @@
 
 ---
 
+## Версия 1.0.1
+
+- Восстановлены номера, названия и подсказки для всех 27 плохих концовок, включая оба варианта подсказки для √B №2.
+- Исправлено отображение изменений отношения персонажей (`好感度：洵＋１`).
+- Восстановлены пропущенные реплики и исправлено разбиение текста в пяти сценах с документами.
+
+**Если уже стоит v1.0**, закройте игру и распакуйте [обновление 4,8 МБ](https://github.com/Lilislv/Root-Double-Xtend-JP-PC-Patch/releases/download/v1.0.1/RootDouble_Xtend_JP_v1.0.1_hotfix.zip) в папку игры с заменой `rwxe.exe` и `data/sn.bin`. Повторно запускать установщик и скачивать видео не нужно.
+
+**Для первой установки** скачайте [полный патч v1.0.1](https://github.com/Lilislv/Root-Double-Xtend-JP-PC-Patch/releases/download/v1.0.1/RootDouble_Xtend_JP_Patch_v1.0.1.zip). Все исправления уже включены.
+
 ## Что входит в патч (Features)
 
 - **Полный японский скрипт (`data/sn.bin`)** — перенесён из японской PS3 Xtend Edition на нативный формат ПК-движка.
@@ -16,7 +26,7 @@
 - **Гибридный UI (`data/sys.cpk`)** — японские текстуры интерфейса из PS3 Xtend Edition с сохранением ПК-специфичных элементов (`Window / Full`, `ACCEPT`, подсказки клавиатуры/геймпада ПК без PS3-кнопок `L1/R1/□/△`).
 - **Интерактивный патчер в 1 клик (`apply_bg_jp_patch.bat`)**:
   - Патчит ваш оригинальный `data/bg.cpk` без сторонних программ (чистый PowerShell, заменяет только 198 различающихся файлов из 5 380).
-  - **Спрашивает про установку японских видеороликов** и при согласии (`Y`) сам скачивает с GitHub Releases и распаковывает оба архива с роликами прямо в `data\movie\` (поочерёдно, автоматически удаляя временные ZIP-файлы; также умеет подхватывать уже скачанные вручную `Movies_Part1/2.zip` в папке игры).
+  - **Спрашивает про установку японских видеороликов** и при согласии (`Y`) сам скачивает с GitHub Releases и распаковывает оба архива с роликами прямо в `data\movie\` (поочерёдно, автоматически удаляя временные ZIP-файлы; также умеет подхватывать уже скачанные вручную `RootDouble_Xtend_JP_Movies_Part1.zip` и `RootDouble_Xtend_JP_Movies_Part2.zip` в папке игры).
 - **Все 16 японских видеороликов (`Movies Part 1` + `Part 2`)** — перекодированы из PS3 Xtend Edition (без вшитых английских субтитров и без хвоста Kickstarter-титров в истинной концовке `MOV_DTD.wmv`).
 - **Скрипт для Agent (`agent/PC_Steam_Root_Double_Xtend.js`)**:
   - Хукает все реплики, имена персонажей, системные вставки, выборы, экран выбора рутов и TIPS.
@@ -29,9 +39,9 @@
 
 Требуется установленная оригинальная английская ПК/Steam-версия **Root Double -Before Crime * After Days- Xtend Edition**.
 
-1. Скачайте **`RootDouble_Xtend_JP_Patch_v1.0.zip`** (~178 МБ) со страницы [**Releases**](../../releases/latest).
-   *(Архивы с видео `Movies_Part1.zip` и `Movies_Part2.zip` качать вручную не обязательно — установщик сам предложит их скачать и поставить!)*
-2. Распакуйте **`RootDouble_Xtend_JP_Patch_v1.0.zip`** в корневую папку игры (туда, где лежит `rwxe.exe`) с заменой файлов (`rwxe.exe`, `data\sn.bin`, `data\sys.cpk`).
+1. Скачайте **`RootDouble_Xtend_JP_Patch_v1.0.1.zip`** (~178 МБ) со страницы [**Releases**](https://github.com/Lilislv/Root-Double-Xtend-JP-PC-Patch/releases/tag/v1.0.1).
+   *(Архивы с видео из [релиза v1.0](https://github.com/Lilislv/Root-Double-Xtend-JP-PC-Patch/releases/tag/v1.0) качать вручную не обязательно — установщик сам предложит их скачать и поставить!)*
+2. Распакуйте **`RootDouble_Xtend_JP_Patch_v1.0.1.zip`** в корневую папку игры (туда, где лежит `rwxe.exe`) с заменой файлов (`rwxe.exe`, `data\sn.bin`, `data\sys.cpk`).
 3. Запустите **`apply_bg_jp_patch.bat`** в корневой папке игры:
    - Скрипт автоматически пропатчит `data\bg.cpk` (создаст бэкап `data\bg.cpk.eng.bak`).
    - Затем спросит, установить ли **японские видеоролики (~2.42 ГБ)** — нажмите **`Y`** для автоматического скачивания и установки (или **`N`**, чтобы пропустить).
@@ -42,6 +52,16 @@
 Скопируйте `agent/PC_Steam_Root_Double_Xtend.js` в папку скриптов вашего **Agent** (`data/scripts/`) и выберите его при подключении к `rwxe.exe`.
 
 ---
+
+## Version 1.0.1
+
+- Restored titles, numbers and hints for all 27 bad endings, including both hint variants for √B #2.
+- Fixed the display of affection changes (`好感度：洵＋１`).
+- Restored missing dialogue and corrected paragraph breaks in five scenes with documents.
+
+**Already using v1.0?** Close the game and extract the [4.8 MB update](https://github.com/Lilislv/Root-Double-Xtend-JP-PC-Patch/releases/download/v1.0.1/RootDouble_Xtend_JP_v1.0.1_hotfix.zip) into the game folder, replacing `rwxe.exe` and `data/sn.bin`. You can skip the installer and movie downloads.
+
+**For a fresh install**, download the [full v1.0.1 patch](https://github.com/Lilislv/Root-Double-Xtend-JP-PC-Patch/releases/download/v1.0.1/RootDouble_Xtend_JP_Patch_v1.0.1.zip). All fixes are included.
 
 ## Installation (English)
 
@@ -56,9 +76,9 @@ Requires an existing installation of the English PC / Steam release of **Root Do
 - **Agent texthooker script (`agent/PC_Steam_Root_Double_Xtend.js`)** supporting dialogue, speaker names, choices, overlays, Route Select, TIPS, real-time Japanese Bible epigraph voiceovers, and timed Japanese movie subtitles.
 
 ### Steps
-1. Download **`RootDouble_Xtend_JP_Patch_v1.0.zip`** (~178 MB) from [**Releases**](../../releases/latest).
-   *(You don't need to download `Movies_Part1/2.zip` manually — the installer can download & extract them automatically!)*
-2. Extract **`RootDouble_Xtend_JP_Patch_v1.0.zip`** into your game root directory (next to `rwxe.exe`), overwriting existing files.
+1. Download **`RootDouble_Xtend_JP_Patch_v1.0.1.zip`** (~178 MB) from [**Releases**](https://github.com/Lilislv/Root-Double-Xtend-JP-PC-Patch/releases/tag/v1.0.1).
+   *(You don't need to download the movies from [v1.0](https://github.com/Lilislv/Root-Double-Xtend-JP-PC-Patch/releases/tag/v1.0) manually — the installer can download & extract them automatically!)*
+2. Extract **`RootDouble_Xtend_JP_Patch_v1.0.1.zip`** into your game root directory (next to `rwxe.exe`), overwriting existing files.
 3. Run **`apply_bg_jp_patch.bat`** in the game root directory:
    - It patches `data\bg.cpk` (backing up the original to `data\bg.cpk.eng.bak`).
    - When prompted about **Japanese movies (~2.42 GB)**, enter **`Y`** to auto-download and install them (or **`N`** to skip).
